@@ -1,0 +1,18 @@
+{
+  "name": "coolify-migrate",
+  "description": "Migrate Coolify and all its services between VPS servers",
+  "owner": {
+    "name": "fazer.ai",
+    "url": "https://fazer.ai"
+  },
+  "plugins": [
+    {
+      "name": "coolify-migrate",
+      "source": "./",
+      "description": "Migrate Coolify and all its services between VPS servers",
+      "version": "1.0.0",
+      "category": "devops",
+      "tags": ["coolify", "migration", "vps", "devops", "server", "backup", "restore", "dns"]
+    }
+  ]
+}

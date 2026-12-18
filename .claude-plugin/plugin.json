@@ -1,0 +1,12 @@
+{
+  "name": "coolify-migrate",
+  "version": "1.0.0",
+  "description": "Migrate Coolify and all its services between VPS servers",
+  "author": {
+    "name": "fazer.ai",
+    "url": "https://fazer.ai"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/fazer-ai/coolify-migrate",
+  "homepage": "https://github.com/fazer-ai/coolify-migrate"
+}
